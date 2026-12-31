@@ -1013,13 +1013,23 @@ FloatingWindow {
             }
         }
 
-        // click surface: reveals controls, toggles fullscreen on double click
+        // click surface: reveals controls; click pauses, double click toggles
+        // fullscreen — the timer keeps the two gestures exclusive.
         MouseArea {
             anchors.fill: parent
             acceptedButtons: Qt.LeftButton
 
-            onClicked: controlsLayer.reveal()
-            onDoubleClicked: window.toggleFullscreen()
+            onClicked: clickTimer.restart()
+            onDoubleClicked: {
+                clickTimer.stop();
+                window.toggleFullscreen();
+            }
+
+            Timer {
+                id: clickTimer
+                interval: Qt.styleHints.mouseDoubleClickInterval > 0 ? Qt.styleHints.mouseDoubleClickInterval : 400
+                onTriggered: if (player.playbackActive()) player.togglePause()
+            }
         }
 
         Keys.onPressed: event => window.handleKey(event)
@@ -1369,6 +1379,7 @@ FloatingWindow {
                 DActionButton {
                     id: fitButton
                     anchors.fill: parent
+                    focusPolicy: Qt.NoFocus
                     iconName: "fit_screen"
                     iconSize: Theme.iconSizeSmall
                     iconColor: Theme.surfaceVariantText
@@ -1378,6 +1389,12 @@ FloatingWindow {
                     onClicked: window.fitWindowToVideo()
                 }
             }
+        }
+
+        PanelBlur {
+            host: controlsBar
+            target: stage
+            shown: controlsLayer.opacity > 0
         }
 
         ControlsBar {
@@ -1402,7 +1419,13 @@ FloatingWindow {
         }
     }
 
+    PanelBlur {
+        host: playlistPanel
+        target: stage
+    }
+
     PlaylistPanel {
+        id: playlistPanel
         Keys.onPressed: event => window.handleKey(event)
         anchors.top: parent.top
         anchors.topMargin: header.height + 24
@@ -1413,6 +1436,11 @@ FloatingWindow {
         open: window.playlistOpen
         player: player
         onCloseRequested: window.playlistOpen = false
+    }
+
+    PanelBlur {
+        host: infoPanel
+        target: stage
     }
 
     InfoPanel {

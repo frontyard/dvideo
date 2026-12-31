@@ -13,7 +13,8 @@ Rectangle {
     property bool open: false
     signal closeRequested
 
-    visible: open
+    opacity: open ? 1 : 0
+    visible: opacity > 0
     LayoutMirroring.enabled: I18n.isRtl
     LayoutMirroring.childrenInherit: true
     onOpenChanged: {
@@ -26,6 +27,12 @@ Rectangle {
     border.width: 1
     border.color: Theme.outlineMedium
     clip: true
+
+    Behavior on opacity {
+        NumberAnimation {
+            duration: Theme.reduceMotion ? 0 : SettingsData.controlsFadeDurationMs
+        }
+    }
 
     Column {
         anchors.fill: parent
@@ -44,6 +51,7 @@ Rectangle {
             }
             DActionButton {
                 iconName: "clear_all"
+                focusPolicy: Qt.NoFocus
                 tooltipText: I18n.tr("Clear playlist", "playlist panel clear button tooltip")
                 backgroundColor: Theme.secondaryContainer
                 iconColor: Theme.onSecondaryContainer
@@ -56,6 +64,7 @@ Rectangle {
             DActionButton {
                 id: closeBtn
                 iconName: "close"
+                focusPolicy: Qt.NoFocus
                 tooltipText: I18n.tr("Close", "playlist panel close button tooltip")
                 buttonSize: Style.buttonHeightXS
                 iconSize: Style.iconSizeSmall
@@ -117,11 +126,13 @@ Rectangle {
                     color: entry.index === player.playlistPos ? Theme.surfaceText : Theme.surfaceTextMedium
                     font.pixelSize: Theme.fontSizeSmall
                     elide: Text.ElideMiddle
+                    wrapMode: Text.NoWrap
                 }
 
                 DIconButton {
                     id: removeBtn
                     iconName: "remove"
+                    focusPolicy: Qt.NoFocus
                     size: "s"
                     tooltipText: I18n.tr("Remove from playlist", "playlist entry remove button tooltip")
                     anchors.right: parent.right

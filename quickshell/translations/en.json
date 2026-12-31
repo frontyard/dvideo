@@ -98,7 +98,7 @@
   {
     "term": "Add to playlist",
     "context": "Add to playlist",
-    "reference": "Modules/SettingsContent.qml:337",
+    "reference": "Modules/SettingsContent.qml:347",
     "comment": "settings open behavior append option"
   },
   {
@@ -128,13 +128,13 @@
   {
     "term": "Aspect ratio",
     "context": "Aspect ratio",
-    "reference": "Modules/ControlsBar.qml:526, Modules/InfoPanel.qml:283",
+    "reference": "Modules/ControlsBar.qml:528, Modules/InfoPanel.qml:283",
     "comment": "media information aspect ratio row | playback options menu item"
   },
   {
     "term": "Aspect ratio: %1",
     "context": "Aspect ratio: %1",
-    "reference": "Modules/PlayerWindow.qml:1208",
+    "reference": "Modules/PlayerWindow.qml:1218",
     "comment": "osd selected aspect ratio mode"
   },
   {
@@ -152,7 +152,7 @@
   {
     "term": "Audio track",
     "context": "Audio track",
-    "reference": "Modules/ControlsBar.qml:362, Modules/ControlsBar.qml:498",
+    "reference": "Modules/ControlsBar.qml:364, Modules/ControlsBar.qml:500",
     "comment": "controls bar tooltip | playback options menu item"
   },
   {
@@ -192,9 +192,15 @@
     "comment": "color palette name"
   },
   {
+    "term": "Blur the video behind the controls bar and the info and playlist panels.",
+    "context": "Blur the video behind the controls bar and the info and playlist panels.",
+    "reference": "Modules/SettingsContent.qml:278",
+    "comment": "settings frosted panels description"
+  },
+  {
     "term": "Bottom",
     "context": "Bottom",
-    "reference": "Modules/SettingsContent.qml:392",
+    "reference": "Modules/SettingsContent.qml:402",
     "comment": "settings osd position bottom option"
   },
   {
@@ -218,7 +224,7 @@
   {
     "term": "Clear playlist",
     "context": "Clear playlist",
-    "reference": "Modules/PlaylistPanel.qml:47",
+    "reference": "Modules/PlaylistPanel.qml:48",
     "comment": "playlist panel clear button tooltip"
   },
   {
@@ -230,7 +236,7 @@
   {
     "term": "Close",
     "context": "Close",
-    "reference": "Modules/InfoPanel.qml:378, Modules/PlaylistPanel.qml:59, Modules/SettingsWindow.qml:95, Modules/WindowHeader.qml:140, Modules/WindowHeader.qml:141",
+    "reference": "Modules/InfoPanel.qml:379, Modules/PlaylistPanel.qml:61, Modules/SettingsWindow.qml:95, Modules/WindowHeader.qml:141, Modules/WindowHeader.qml:142",
     "comment": "media information panel close button tooltip | playlist panel close button tooltip | window close button tooltip"
   },
   {
@@ -260,7 +266,7 @@
   {
     "term": "Color scheme the player follows.",
     "context": "Color scheme the player follows.",
-    "reference": "Modules/SettingsContent.qml:365",
+    "reference": "Modules/SettingsContent.qml:375",
     "comment": "settings theme description"
   },
   {
@@ -284,7 +290,7 @@
   {
     "term": "Controls hide delay",
     "context": "Controls hide delay",
-    "reference": "Modules/SettingsContent.qml:276",
+    "reference": "Modules/SettingsContent.qml:286",
     "comment": "settings hide delay row"
   },
   {
@@ -338,7 +344,7 @@
   {
     "term": "Dark",
     "context": "Dark",
-    "reference": "Modules/SettingsContent.qml:366",
+    "reference": "Modules/SettingsContent.qml:376",
     "comment": "settings theme dark option"
   },
   {
@@ -356,7 +362,7 @@
   {
     "term": "Distance from the bottom edge of the window.",
     "context": "Distance from the bottom edge of the window.",
-    "reference": "Modules/SettingsContent.qml:434",
+    "reference": "Modules/SettingsContent.qml:444",
     "comment": "settings subtitle position description"
   },
   {
@@ -386,7 +392,7 @@
   {
     "term": "Empty",
     "context": "Empty",
-    "reference": "Modules/PlaylistPanel.qml:145",
+    "reference": "Modules/PlaylistPanel.qml:149",
     "comment": "empty playlist"
   },
   {
@@ -398,7 +404,7 @@
   {
     "term": "Exit fullscreen",
     "context": "Exit fullscreen",
-    "reference": "Modules/WindowHeader.qml:127, Modules/WindowHeader.qml:128",
+    "reference": "Modules/WindowHeader.qml:128, Modules/WindowHeader.qml:129",
     "comment": "window fullscreen button tooltip"
   },
   {
@@ -416,7 +422,7 @@
   {
     "term": "Fit window to video",
     "context": "Fit window to video",
-    "reference": "Modules/PlayerWindow.qml:1376",
+    "reference": "Modules/PlayerWindow.qml:1387",
     "comment": "window header fit button tooltip"
   },
   {
@@ -432,9 +438,15 @@
     "comment": "media information framerate row"
   },
   {
+    "term": "Frosted panels",
+    "context": "Frosted panels",
+    "reference": "Modules/SettingsContent.qml:276",
+    "comment": "settings frosted panels row"
+  },
+  {
     "term": "Fullscreen",
     "context": "Fullscreen",
-    "reference": "Modules/SettingsKeyboardPage.qml:100, Modules/WindowHeader.qml:127, Modules/WindowHeader.qml:128",
+    "reference": "Modules/SettingsKeyboardPage.qml:100, Modules/WindowHeader.qml:128, Modules/WindowHeader.qml:129",
     "comment": "keyboard shortcut row title | window fullscreen button tooltip"
   },
   {
@@ -470,7 +482,7 @@
   {
     "term": "How long the controls stay visible during playback before fading out.",
     "context": "How long the controls stay visible during playback before fading out.",
-    "reference": "Modules/SettingsContent.qml:278",
+    "reference": "Modules/SettingsContent.qml:288",
     "comment": "settings hide delay description"
   },
   {
@@ -518,13 +530,13 @@
   {
     "term": "Light",
     "context": "Light",
-    "reference": "Modules/SettingsContent.qml:366",
+    "reference": "Modules/SettingsContent.qml:376",
     "comment": "settings theme light option"
   },
   {
     "term": "Loop file",
     "context": "Loop file",
-    "reference": "Modules/ControlsBar.qml:466, Modules/PlayerWindow.qml:527, Modules/SettingsKeyboardPage.qml:72",
+    "reference": "Modules/ControlsBar.qml:468, Modules/PlayerWindow.qml:527, Modules/SettingsKeyboardPage.qml:72",
     "comment": "keyboard shortcut row title | osd loop enabled | playback options menu item"
   },
   {
@@ -548,7 +560,7 @@
   {
     "term": "Media information",
     "context": "Media information",
-    "reference": "Modules/ControlsBar.qml:415, Modules/ControlsBar.qml:515",
+    "reference": "Modules/ControlsBar.qml:417, Modules/ControlsBar.qml:517",
     "comment": "controls bar tooltip | playback options menu item"
   },
   {
@@ -566,7 +578,7 @@
   {
     "term": "Minimize",
     "context": "Minimize",
-    "reference": "Modules/WindowHeader.qml:109, Modules/WindowHeader.qml:110",
+    "reference": "Modules/WindowHeader.qml:110, Modules/WindowHeader.qml:111",
     "comment": "window minimize button tooltip"
   },
   {
@@ -590,7 +602,7 @@
   {
     "term": "Mute",
     "context": "Mute",
-    "reference": "Modules/ControlsBar.qml:241",
+    "reference": "Modules/ControlsBar.qml:242",
     "comment": "controls bar tooltip"
   },
   {
@@ -614,7 +626,7 @@
   {
     "term": "Next in playlist",
     "context": "Next in playlist",
-    "reference": "Modules/ControlsBar.qml:321",
+    "reference": "Modules/ControlsBar.qml:323",
     "comment": "controls bar tooltip"
   },
   {
@@ -626,7 +638,7 @@
   {
     "term": "OSD position",
     "context": "OSD position",
-    "reference": "Modules/SettingsContent.qml:389",
+    "reference": "Modules/SettingsContent.qml:399",
     "comment": "settings osd position row"
   },
   {
@@ -644,7 +656,7 @@
   {
     "term": "On-screen display",
     "context": "On-screen display",
-    "reference": "Modules/SettingsContent.qml:374, Modules/SettingsContent.qml:379",
+    "reference": "Modules/SettingsContent.qml:384, Modules/SettingsContent.qml:389",
     "comment": "settings osd card title | settings osd row"
   },
   {
@@ -656,7 +668,7 @@
   {
     "term": "Open file",
     "context": "Open file",
-    "reference": "Modules/ControlsBar.qml:424, Modules/SettingsKeyboardPage.qml:115",
+    "reference": "Modules/ControlsBar.qml:426, Modules/SettingsKeyboardPage.qml:115",
     "comment": "controls bar tooltip | keyboard shortcut row title"
   },
   {
@@ -668,7 +680,7 @@
   {
     "term": "Opening files while playing",
     "context": "Opening files while playing",
-    "reference": "Modules/SettingsContent.qml:334",
+    "reference": "Modules/SettingsContent.qml:344",
     "comment": "settings open behavior row"
   },
   {
@@ -680,7 +692,7 @@
   {
     "term": "Original",
     "context": "Original",
-    "reference": "Modules/PlayerWindow.qml:1152",
+    "reference": "Modules/PlayerWindow.qml:1162",
     "comment": "aspect ratio mode option"
   },
   {
@@ -692,7 +704,7 @@
   {
     "term": "Pause",
     "context": "Pause",
-    "reference": "Modules/ControlsBar.qml:304, Modules/PlayerWindow.qml:262",
+    "reference": "Modules/ControlsBar.qml:306, Modules/PlayerWindow.qml:262",
     "comment": "controls bar tooltip | osd playback state"
   },
   {
@@ -716,7 +728,7 @@
   {
     "term": "Play",
     "context": "Play",
-    "reference": "Modules/ControlsBar.qml:304, Modules/PlayerWindow.qml:262",
+    "reference": "Modules/ControlsBar.qml:306, Modules/PlayerWindow.qml:262",
     "comment": "controls bar tooltip | osd playback state"
   },
   {
@@ -734,13 +746,13 @@
   {
     "term": "Playback options",
     "context": "Playback options",
-    "reference": "Modules/ControlsBar.qml:430",
+    "reference": "Modules/ControlsBar.qml:432",
     "comment": "controls bar tooltip"
   },
   {
     "term": "Playlist",
     "context": "Playlist",
-    "reference": "Modules/ControlsBar.qml:234",
+    "reference": "Modules/ControlsBar.qml:235",
     "comment": "controls bar tooltip"
   },
   {
@@ -758,7 +770,7 @@
   {
     "term": "Previous in playlist",
     "context": "Previous in playlist",
-    "reference": "Modules/ControlsBar.qml:281",
+    "reference": "Modules/ControlsBar.qml:283",
     "comment": "controls bar tooltip"
   },
   {
@@ -788,19 +800,19 @@
   {
     "term": "Remember volume",
     "context": "Remember volume",
-    "reference": "Modules/SettingsContent.qml:298",
+    "reference": "Modules/SettingsContent.qml:308",
     "comment": "settings remember volume row"
   },
   {
     "term": "Remove from playlist",
     "context": "Remove from playlist",
-    "reference": "Modules/PlaylistPanel.qml:126",
+    "reference": "Modules/PlaylistPanel.qml:130",
     "comment": "playlist entry remove button tooltip"
   },
   {
     "term": "Replace playlist",
     "context": "Replace playlist",
-    "reference": "Modules/SettingsContent.qml:337",
+    "reference": "Modules/SettingsContent.qml:347",
     "comment": "settings open behavior replace option"
   },
   {
@@ -818,7 +830,7 @@
   {
     "term": "Restore the last volume when the player starts.",
     "context": "Restore the last volume when the player starts.",
-    "reference": "Modules/SettingsContent.qml:300",
+    "reference": "Modules/SettingsContent.qml:310",
     "comment": "settings remember volume description"
   },
   {
@@ -860,13 +872,13 @@
   {
     "term": "Seconds to skip with the left and right arrow keys.",
     "context": "Seconds to skip with the left and right arrow keys.",
-    "reference": "Modules/SettingsContent.qml:323",
+    "reference": "Modules/SettingsContent.qml:333",
     "comment": "settings seek step description"
   },
   {
     "term": "Seek backward",
     "context": "Seek backward",
-    "reference": "Modules/ControlsBar.qml:292, Modules/ControlsBar.qml:477, Modules/SettingsKeyboardPage.qml:17",
+    "reference": "Modules/ControlsBar.qml:294, Modules/ControlsBar.qml:479, Modules/SettingsKeyboardPage.qml:17",
     "comment": "controls bar tooltip | keyboard shortcut row title | playback options menu item"
   },
   {
@@ -884,7 +896,7 @@
   {
     "term": "Seek forward",
     "context": "Seek forward",
-    "reference": "Modules/ControlsBar.qml:310, Modules/ControlsBar.qml:487, Modules/SettingsKeyboardPage.qml:22",
+    "reference": "Modules/ControlsBar.qml:312, Modules/ControlsBar.qml:489, Modules/SettingsKeyboardPage.qml:22",
     "comment": "controls bar tooltip | keyboard shortcut row title | playback options menu item"
   },
   {
@@ -902,19 +914,19 @@
   {
     "term": "Seek step",
     "context": "Seek step",
-    "reference": "Modules/SettingsContent.qml:321",
+    "reference": "Modules/SettingsContent.qml:331",
     "comment": "settings seek step row"
   },
   {
     "term": "Select the first subtitle track when a file starts playing.",
     "context": "Select the first subtitle track when a file starts playing.",
-    "reference": "Modules/SettingsContent.qml:411",
+    "reference": "Modules/SettingsContent.qml:421",
     "comment": "settings auto subtitles description"
   },
   {
     "term": "Settings",
     "context": "Settings",
-    "reference": "Modules/ControlsBar.qml:536, Modules/SettingsKeyboardPage.qml:131, Modules/SettingsWindow.qml:94",
+    "reference": "Modules/ControlsBar.qml:538, Modules/SettingsKeyboardPage.qml:131, Modules/SettingsWindow.qml:94",
     "comment": "keyboard shortcuts settings section title | playback options menu item | settings window header title"
   },
   {
@@ -926,7 +938,7 @@
   {
     "term": "Show brief playback feedback messages over the video.",
     "context": "Show brief playback feedback messages over the video.",
-    "reference": "Modules/SettingsContent.qml:381",
+    "reference": "Modules/SettingsContent.qml:391",
     "comment": "settings osd description"
   },
   {
@@ -944,13 +956,13 @@
   {
     "term": "Show subtitles automatically",
     "context": "Show subtitles automatically",
-    "reference": "Modules/SettingsContent.qml:409",
+    "reference": "Modules/SettingsContent.qml:419",
     "comment": "settings auto subtitles row"
   },
   {
     "term": "Shuffle",
     "context": "Shuffle",
-    "reference": "Modules/ControlsBar.qml:457",
+    "reference": "Modules/ControlsBar.qml:459",
     "comment": "playback options menu item"
   },
   {
@@ -1016,7 +1028,7 @@
   {
     "term": "Stretch",
     "context": "Stretch",
-    "reference": "Modules/PlayerWindow.qml:1154",
+    "reference": "Modules/PlayerWindow.qml:1164",
     "comment": "aspect ratio mode option"
   },
   {
@@ -1028,19 +1040,19 @@
   {
     "term": "Subtitle font size",
     "context": "Subtitle font size",
-    "reference": "Modules/SettingsContent.qml:419",
+    "reference": "Modules/SettingsContent.qml:429",
     "comment": "settings subtitle font size row"
   },
   {
     "term": "Subtitle position",
     "context": "Subtitle position",
-    "reference": "Modules/SettingsContent.qml:432",
+    "reference": "Modules/SettingsContent.qml:442",
     "comment": "settings subtitle position row"
   },
   {
     "term": "Subtitles",
     "context": "Subtitles",
-    "reference": "Modules/ControlsBar.qml:389, Modules/ControlsBar.qml:507, Modules/SettingsContent.qml:20, Modules/SettingsSidebar.qml:83",
+    "reference": "Modules/ControlsBar.qml:391, Modules/ControlsBar.qml:509, Modules/SettingsContent.qml:20, Modules/SettingsSidebar.qml:83",
     "comment": "controls bar tooltip | playback options menu item | settings sidebar tab label"
   },
   {
@@ -1064,7 +1076,7 @@
   {
     "term": "System",
     "context": "System",
-    "reference": "Modules/SettingsContent.qml:366",
+    "reference": "Modules/SettingsContent.qml:376",
     "comment": "settings theme system option"
   },
   {
@@ -1082,13 +1094,13 @@
   {
     "term": "Text size of the subtitle overlay.",
     "context": "Text size of the subtitle overlay.",
-    "reference": "Modules/SettingsContent.qml:421",
+    "reference": "Modules/SettingsContent.qml:431",
     "comment": "settings subtitle font size description"
   },
   {
     "term": "Theme",
     "context": "Theme",
-    "reference": "Modules/SettingsContent.qml:358, Modules/SettingsContent.qml:363",
+    "reference": "Modules/SettingsContent.qml:368, Modules/SettingsContent.qml:373",
     "comment": "settings theme card title | settings theme row"
   },
   {
@@ -1106,7 +1118,7 @@
   {
     "term": "Top",
     "context": "Top",
-    "reference": "Modules/SettingsContent.qml:392",
+    "reference": "Modules/SettingsContent.qml:402",
     "comment": "settings osd position top option"
   },
   {
@@ -1118,7 +1130,7 @@
   {
     "term": "Unmute",
     "context": "Unmute",
-    "reference": "Modules/ControlsBar.qml:241",
+    "reference": "Modules/ControlsBar.qml:242",
     "comment": "controls bar tooltip"
   },
   {
@@ -1154,13 +1166,13 @@
   {
     "term": "Volume change per scroll step.",
     "context": "Volume change per scroll step.",
-    "reference": "Modules/SettingsContent.qml:310",
+    "reference": "Modules/SettingsContent.qml:320",
     "comment": "settings volume step description"
   },
   {
     "term": "Volume step",
     "context": "Volume step",
-    "reference": "Modules/SettingsContent.qml:308",
+    "reference": "Modules/SettingsContent.qml:318",
     "comment": "settings volume step row"
   },
   {
@@ -1172,13 +1184,13 @@
   {
     "term": "What happens when you open new files while something is already playing.",
     "context": "What happens when you open new files while something is already playing.",
-    "reference": "Modules/SettingsContent.qml:336",
+    "reference": "Modules/SettingsContent.qml:346",
     "comment": "settings open behavior description"
   },
   {
     "term": "Where on-screen messages appear.",
     "context": "Where on-screen messages appear.",
-    "reference": "Modules/SettingsContent.qml:391",
+    "reference": "Modules/SettingsContent.qml:401",
     "comment": "settings osd position description"
   },
   {
@@ -1196,13 +1208,19 @@
   {
     "term": "audio level restore startup",
     "context": "audio level restore startup",
-    "reference": "Modules/SettingsContent.qml:299",
+    "reference": "Modules/SettingsContent.qml:309",
     "comment": "settings search keywords, space separated, add synonyms in your language"
   },
   {
     "term": "audio scroll wheel increment percent",
     "context": "audio scroll wheel increment percent",
-    "reference": "Modules/SettingsContent.qml:309",
+    "reference": "Modules/SettingsContent.qml:319",
+    "comment": "settings search keywords, space separated, add synonyms in your language"
+  },
+  {
+    "term": "blur transparency frosted glass panels controls",
+    "context": "blur transparency frosted glass panels controls",
+    "reference": "Modules/SettingsContent.qml:277",
     "comment": "settings search keywords, space separated, add synonyms in your language"
   },
   {
@@ -1232,7 +1250,7 @@
   {
     "term": "dark light color scheme mode",
     "context": "dark light color scheme mode",
-    "reference": "Modules/SettingsContent.qml:364",
+    "reference": "Modules/SettingsContent.qml:374",
     "comment": "settings search keywords, space separated, add synonyms in your language"
   },
   {
@@ -1256,7 +1274,7 @@
   {
     "term": "fade timeout seconds overlay disappear autohide",
     "context": "fade timeout seconds overlay disappear autohide",
-    "reference": "Modules/SettingsContent.qml:277",
+    "reference": "Modules/SettingsContent.qml:287",
     "comment": "settings search keywords, space separated, add synonyms in your language"
   },
   {
@@ -1286,25 +1304,25 @@
   {
     "term": "osd overlay messages volume feedback",
     "context": "osd overlay messages volume feedback",
-    "reference": "Modules/SettingsContent.qml:380",
+    "reference": "Modules/SettingsContent.qml:390",
     "comment": "settings search keywords, space separated, add synonyms in your language"
   },
   {
     "term": "osd top bottom overlay placement",
     "context": "osd top bottom overlay placement",
-    "reference": "Modules/SettingsContent.qml:390",
+    "reference": "Modules/SettingsContent.qml:400",
     "comment": "settings search keywords, space separated, add synonyms in your language"
   },
   {
     "term": "playlist queue append replace double click file manager",
     "context": "playlist queue append replace double click file manager",
-    "reference": "Modules/SettingsContent.qml:335",
+    "reference": "Modules/SettingsContent.qml:345",
     "comment": "settings search keywords, space separated, add synonyms in your language"
   },
   {
     "term": "skip jump arrow keys seconds rewind forward",
     "context": "skip jump arrow keys seconds rewind forward",
-    "reference": "Modules/SettingsContent.qml:322",
+    "reference": "Modules/SettingsContent.qml:332",
     "comment": "settings search keywords, space separated, add synonyms in your language"
   },
   {
@@ -1316,19 +1334,19 @@
   {
     "term": "subtitles automatic first track captions enable",
     "context": "subtitles automatic first track captions enable",
-    "reference": "Modules/SettingsContent.qml:410",
+    "reference": "Modules/SettingsContent.qml:420",
     "comment": "settings search keywords, space separated, add synonyms in your language"
   },
   {
     "term": "subtitles bottom margin vertical offset captions",
     "context": "subtitles bottom margin vertical offset captions",
-    "reference": "Modules/SettingsContent.qml:433",
+    "reference": "Modules/SettingsContent.qml:443",
     "comment": "settings search keywords, space separated, add synonyms in your language"
   },
   {
     "term": "subtitles text size captions scale",
     "context": "subtitles text size captions scale",
-    "reference": "Modules/SettingsContent.qml:420",
+    "reference": "Modules/SettingsContent.qml:430",
     "comment": "settings search keywords, space separated, add synonyms in your language"
   },
   {

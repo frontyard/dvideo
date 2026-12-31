@@ -179,6 +179,7 @@ Rectangle {
         // seek slider across the top edge; media playback direction stays LTR in RTL
         DSlider {
             id: seekSlider
+            focusPolicy: Qt.NoFocus
             Layout.fillWidth: true
             Layout.bottomMargin: 6
             LayoutMirroring.enabled: false
@@ -243,6 +244,7 @@ Rectangle {
                 }
                 DSlider {
                     id: volumeSlider
+                    focusPolicy: Qt.NoFocus
                     visible: !bar.tight
                     y: Math.round((parent.height - height) / 2)
                     width: bar.volumeSliderWidth

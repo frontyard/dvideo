@@ -195,7 +195,7 @@ Singleton {
             property real floatingWindowTransparency: 1.0
             property bool floatingWindowForegroundLayers: true
             property real floatingWindowForegroundTransparency: 1.0
-            property bool blurEnabled: false
+            property bool blurEnabled: true
             property string language: ""
 
             property bool controlsAutoHide: true

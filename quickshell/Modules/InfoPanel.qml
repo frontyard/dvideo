@@ -13,7 +13,8 @@ Rectangle {
     property bool open: false
     signal closeRequested
 
-    visible: open
+    opacity: open ? 1 : 0
+    visible: opacity > 0
     LayoutMirroring.enabled: I18n.isRtl
     LayoutMirroring.childrenInherit: true
     width: 360
@@ -22,6 +23,12 @@ Rectangle {
     border.width: 1
     border.color: Theme.outlineMedium
     clip: true
+
+    Behavior on opacity {
+        NumberAnimation {
+            duration: Theme.reduceMotion ? 0 : SettingsData.controlsFadeDurationMs
+        }
+    }
 
     // rows: [{section} | {label, value}]
     property var rows: []
@@ -375,6 +382,7 @@ Rectangle {
             }
             DActionButton {
                 iconName: "close"
+                focusPolicy: Qt.NoFocus
                 tooltipText: I18n.tr("Close", "media information panel close button tooltip")
                 buttonSize: Style.buttonHeightXS
                 iconSize: Style.iconSizeSmall
@@ -395,7 +403,7 @@ Rectangle {
         opacity: 0.4
     }
 
-    Flickable {
+    DFlickable {
         anchors.top: divider.bottom
         anchors.bottom: parent.bottom
         width: parent.width
@@ -418,7 +426,7 @@ Rectangle {
                 delegate: Item {
                     required property var modelData
 
-                    width: parent ? parent.width : 0
+                    width: parent ? parent.width - statsColumn.leftPadding - statsColumn.rightPadding : 0
                     height: modelData.section ? 26 : 18
 
                     StyledText {
@@ -429,6 +437,7 @@ Rectangle {
                         font.pixelSize: Theme.fontSizeXSmall
                         font.weight: Font.DemiBold
                         verticalAlignment: Text.AlignVCenter
+                        wrapMode: Text.NoWrap
                     }
 
                     Row {
@@ -442,6 +451,7 @@ Rectangle {
                             color: Theme.surfaceVariantText
                             font.pixelSize: Theme.fontSizeXSmall
                             elide: Text.ElideRight
+                            wrapMode: Text.NoWrap
                         }
                         StyledText {
                             width: parent.width - 100
@@ -449,6 +459,7 @@ Rectangle {
                             color: Theme.surfaceText
                             font.pixelSize: Theme.fontSizeXSmall
                             elide: modelData.elide ? Text.ElideMiddle : Text.ElideRight
+                            wrapMode: Text.NoWrap
                         }
                     }
                 }

@@ -224,6 +224,13 @@
     "comment": ""
   },
   {
+    "term": "Blur the video behind the controls bar and the info and playlist panels.",
+    "translation": "",
+    "context": "settings frosted panels description",
+    "reference": "",
+    "comment": ""
+  },
+  {
     "term": "Bottom",
     "translation": "",
     "context": "settings osd position bottom option",
@@ -500,6 +507,13 @@
     "term": "Framerate",
     "translation": "",
     "context": "media information framerate row",
+    "reference": "",
+    "comment": ""
+  },
+  {
+    "term": "Frosted panels",
+    "translation": "",
+    "context": "settings frosted panels row",
     "reference": "",
     "comment": ""
   },
@@ -1401,6 +1415,13 @@
   },
   {
     "term": "audio scroll wheel increment percent",
+    "translation": "",
+    "context": "settings search keywords, space separated, add synonyms in your language",
+    "reference": "",
+    "comment": ""
+  },
+  {
+    "term": "blur transparency frosted glass panels controls",
     "translation": "",
     "context": "settings search keywords, space separated, add synonyms in your language",
     "reference": "",

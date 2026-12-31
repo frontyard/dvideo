@@ -48,6 +48,7 @@ Item {
 
     component WindowButton: DActionButton {
         anchors.verticalCenter: parent.verticalCenter
+        focusPolicy: Qt.NoFocus
         buttonSize: Style.buttonHeightXS
         iconSize: Style.iconSizeSmall
         iconColor: Style.onSurfaceVariant

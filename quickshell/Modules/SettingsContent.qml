@@ -270,6 +270,16 @@ Item {
                     onToggled: checked => SettingsData.controlsAutoHide = checked
                 }
 
+                DQS.SettingsToggleRow {
+                    settingKey: "blurEnabled"
+                    iconName: "blur_on"
+                    text: I18n.tr("Frosted panels", "settings frosted panels row")
+                    keywords: I18n.tr("blur transparency frosted glass panels controls", "settings search keywords, space separated, add synonyms in your language")
+                    description: I18n.tr("Blur the video behind the controls bar and the info and playlist panels.", "settings frosted panels description")
+                    checked: SettingsData.blurEnabled
+                    onToggled: checked => SettingsData.blurEnabled = checked
+                }
+
                 DQS.SettingsSliderRow {
                     settingKey: "controlsHideDelay"
                     iconName: "timer"

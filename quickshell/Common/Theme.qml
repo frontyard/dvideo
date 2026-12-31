@@ -581,7 +581,7 @@ Singleton {
     readonly property bool foregroundLayers: floatingWindowForegroundLayers
     readonly property real foregroundLayerTransparency: floatingWindowForegroundTransparency
     readonly property real foregroundAlpha: floatingWindowForegroundAlpha
-    readonly property bool blurLayersActive: false
+    readonly property bool blurLayersActive: SettingsData.blurEnabled
     readonly property bool connectedSurfaceBlurEnabled: true
 
     readonly property color windowSurface: withAlpha(hostSurface, floatingWindowTransparency)

@@ -7,6 +7,44 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- The controls bar, playlist and info panels now frost over the video: a
+  live blurred capture of the stage sits behind their translucent surface
+  instead of showing the unblurred picture through the tint. Toggleable
+  in Settings (Window > Frosted panels), disabled under software
+  rendering and inactive while the surfaces are hidden
+- Clicking the video now toggles play/pause; the action waits out the
+  system double-click interval so a double-click still only toggles
+  fullscreen
+
+### Changed
+
+- The playlist and media information panels now fade in and out on open
+  and close like the controls bar, following the same
+  `controlsFadeDurationMs` timing; their frosted backdrops fade with them
+- The application icon is now drawn in the Dux Icons style: a lavender film
+  strip with a mid-tone rim and play glyph on a transparent background,
+  matching the other Dux app artwork and letting the icon theme supply the
+  tile
+
+### Fixed
+
+- Long text in the playlist and info panels now ellipsizes instead of
+  wrapping onto a clipped second line: StyledText defaults to word
+  wrapping, which silently overrode the rows' elide settings
+- The media information panel now scrolls with the mouse wheel and
+  touchpad and shows a themed scrollbar: it used a plain Flickable, which
+  only responded to dragging, and is now a DFlickable like the rest of
+  the UI
+- Clicking a button in the window header or the playlist/info panels no
+  longer steals keyboard focus: the shared button template focuses on mouse
+  press, so the button kept its focus ring and swallowed the next key
+  presses (space re-clicked it instead of toggling pause). The seek and
+  volume sliders behaved the same — after a scrub, arrow keys stepped the
+  slider instead of seeking. Header, panel, and slider controls in the
+  player window are now focus-free like the controls bar buttons
+
 ## [0.8.1] - 2026-12-31
 
 ### Added
