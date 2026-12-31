@@ -36,6 +36,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Debian packages are now built per suite: releases ship trixie, sid and
+  forky .debs, each pinning the exact Qt private ABI it was compiled
+  against, so the package installs on testing/unstable where the previous
+  trixie-only build could not. The suite tag rides in the version (e.g.
+  `-1+trixie`, `-1+sid`) so the artifacts can't be confused. Note a sid or
+  forky build remains bound to that suite's Qt version and goes stale again
+  on the next Qt transition
 - Stretch aspect-ratio mode now actually stretches the video to the window:
   mpv's legacy `-1` aspect value only prefers the container aspect, so the
   player now uses mpv's real no-keepaspect scaling mode instead

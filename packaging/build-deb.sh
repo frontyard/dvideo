@@ -10,6 +10,9 @@ resolve_version
 ARCH=$(dpkg --print-architecture)
 ROOT=build/deb-root
 OUT=build
+# DEB_DIST tags the debian revision (+trixie/+sid) so the CI's per-suite
+# builds ship self-describing versions instead of colliding filenames.
+DEBREV=1${DEB_DIST:++$DEB_DIST}
 
 rm -rf "$ROOT"
 mkdir -p "$ROOT" "$OUT"
@@ -50,7 +53,7 @@ DLOPEN_DEPS="qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-window, qml6-
 mkdir -p "$ROOT/DEBIAN"
 cat > "$ROOT/DEBIAN/control" <<EOF
 Package: $PKG
-Version: $PKGVER-1
+Version: $PKGVER-$DEBREV
 Section: video
 Priority: optional
 Architecture: $ARCH
@@ -64,5 +67,5 @@ Description: mpv-based media player with a Quickshell UI
  The Quickshell runtime is bundled — no external qs needed.
 EOF
 
-dpkg-deb --build --root-owner-group "$ROOT" "$OUT/${PKG}_${PKGVER}-1_${ARCH}.deb"
-echo "built $OUT/${PKG}_${PKGVER}-1_${ARCH}.deb"
+dpkg-deb --build --root-owner-group "$ROOT" "$OUT/${PKG}_${PKGVER}-${DEBREV}_${ARCH}.deb"
+echo "built $OUT/${PKG}_${PKGVER}-${DEBREV}_${ARCH}.deb"
