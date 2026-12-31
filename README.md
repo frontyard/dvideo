@@ -13,20 +13,12 @@ interface, so it works with Dux Modular Shell as well as any Linux desktop.
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/screenshots/playback.png" alt="Dux Video playback with floating controls and subtitles"></td>
-    <td width="50%"><img src="assets/screenshots/subtitles.png" alt="Dux Video themed subtitle overlay"></td>
+    <td width="50%"><img src="assets/screenshots/Screenshot%20from%202026-12-31%2022-54-20.png" alt="Dux Video playback controls and media info panel"></td>
+    <td width="50%"><img src="assets/screenshots/Screenshot%20from%202026-12-31%2022-53-47.png" alt="Dux Video settings window"></td>
   </tr>
   <tr>
-    <td align="center">Playback controls with live DMS/matugen theming</td>
-    <td align="center">Themed subtitle overlay</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/screenshots/settings.png" alt="Dux Video settings window"></td>
-    <td width="50%"></td>
-  </tr>
-  <tr>
+    <td align="center">Playback controls and media info panel</td>
     <td align="center">Settings window with sidebar and search</td>
-    <td align="center"></td>
   </tr>
 </table>
 
